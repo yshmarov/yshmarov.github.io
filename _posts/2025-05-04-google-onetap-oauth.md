@@ -6,6 +6,8 @@ tags: google oauth omniauth
 thumbnail: /assets/thumbnails/google.png
 ---
 
+**Update, December 2026.** Both `from_omniauth` and `from_google_onetap` below find an existing user by email. Google only vouches for an email when it ends in `@gmail.com` or the account is in Google Workspace (`hd` is set). For any other address, someone who no longer owns the mailbox can still sign in to that user's account. [Here's how to link accounts safely]({% post_url 2026-12-12-google-oauth-account-linking %}).
+
 Let's implement google auth popup:
 
 ![google-one-touch-preview](/assets/images/google-one-touch-preview.png)
