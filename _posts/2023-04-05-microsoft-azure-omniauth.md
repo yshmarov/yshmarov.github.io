@@ -7,6 +7,8 @@ thumbnail: /assets/thumbnails/windows-logo.png
 youtube_id: 3BNJ3G226_o
 ---
 
+**Update, December 2026.** The callback below finds an existing user by email. In Microsoft Entra ID (Azure AD) the `email` claim is not verified: an admin of any tenant can set it to any address. That is the 2023 "nOAuth" account takeover. Look users up by the `uid` instead. [More on linking accounts safely]({% post_url 2026-12-12-google-oauth-account-linking %}).
+
 While @google emails are popular among tech startups, most corporations use Microsoft to manage their employees email addresses. These companies often want to enable their employees to single-sign-on to work-related services with their Microsoft account.
 
 Previously I've written about setting up [**omniauth with Github**]({% post_url 2021-05-31-devise-omniauth-github %}){:target="blank"}.

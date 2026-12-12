@@ -7,6 +7,8 @@ thumbnail: /assets/thumbnails/github-logo.png
 youtube_id: ijFAWWD4_JM
 ---
 
+**Update, December 2026.** The `from_omniauth` below finds an existing user by email. That lets anyone whose GitHub account shows the same email sign in to that user's account, and GitHub only checked the email once. Store the GitHub `uid` and look users up by it. [Here's how I link accounts safely now]({% post_url 2026-12-12-google-oauth-account-linking %}).
+
 If we are using Devise for user authentication, it's easy to add omniauth authentication (via a social provider). Let's use [**omniauth github gem**](https://github.com/omniauth/omniauth-github){:target="blank"} to allow "Login via Github".
 
 ### Installation:
