@@ -7,7 +7,7 @@ thumbnail: /assets/thumbnails/windows-logo.png
 youtube_id: 3BNJ3G226_o
 ---
 
-**Update, December 2026.** The callback below finds an existing user by email. In Microsoft Entra ID (Azure AD) the `email` claim is not verified: an admin of any tenant can set it to any address. That is the 2023 "nOAuth" account takeover. Look users up by the `uid` instead. [More on linking accounts safely]({% post_url 2026-12-12-google-oauth-account-linking %}).
+**Update, December 2026.** The callback below finds an existing user by email. In Microsoft Entra ID (Azure AD) the `email` claim is an editable attribute. When this post was written, it could carry an address from a domain the tenant never verified: the 2023 "nOAuth" account takeover. Microsoft [recommends](https://learn.microsoft.com/entra/identity-platform/migrate-off-email-claim-authorization) identifying users by tenant and object ID (`tid` + `oid`), not by email. [More on linking accounts safely]({% post_url 2026-12-12-google-oauth-account-linking %}).
 
 While @google emails are popular among tech startups, most corporations use Microsoft to manage their employees email addresses. These companies often want to enable their employees to single-sign-on to work-related services with their Microsoft account.
 

@@ -25,7 +25,9 @@ Google says this directly in [Verify the Google ID token](https://developers.goo
 > Cases where Google is authoritative:
 > - `email` has a `@gmail.com` suffix, this is a Gmail account.
 > - `email_verified` is true and `hd` is set, this is a Google Workspace account.
->
+
+and, a few lines later:
+
 > `email_verified` can also be true as Google initially verified the user when the Google account was created, however ownership of the third party email account may have since changed.
 
 `hd` is the Workspace domain. If it is present, the company's Google Workspace admin controls the account. Whoever removes a departed employee's mailbox also removes their Google account.
@@ -48,7 +50,7 @@ The unique index matters. It stops two users from claiming the same Google accou
 
 ### Find or link the user
 
-With [omniauth-google-oauth2](https://github.com/zquestz/omniauth-google-oauth2), `auth.uid` is Google's `sub`, and `hd` only appears in `auth.extra.raw_info` (so don't set `skip_info: true`).
+With [omniauth-google-oauth2](https://github.com/zquestz/omniauth-google-oauth2), `auth.uid` is Google's `sub`. `email_verified` and `hd` are in `auth.extra.raw_info` (from Google's userinfo endpoint), so don't set `skip_info: true`.
 
 ```ruby
 # app/models/user.rb
@@ -88,7 +90,7 @@ What each guard does:
 - **`active_for_authentication?`.** Devise's check for locked, unconfirmed or deactivated accounts. Without it, Google sign-in would let those users skip the block.
 - **`with_lock` and the `google_uid` comparison.** If the account is already linked to a different Google account, don't replace the link. The lock stops two simultaneous callbacks from both linking.
 
-My app is invite-only, so an unknown email returns `nil` and nobody is created. If you allow sign-up with Google, create the new user only when no account has that email yet. Creating a brand new account is safe; attaching Google to someone else's is the risky part.
+My app is invite-only, so an unknown email returns `nil` and nobody is created. If you allow sign-up with Google, apply the same rule there. Creating an account for a `company.com` address that Google isn't authoritative for lets a former owner of that mailbox set it up first. When the real owner later resets the password, the old Google link still lets the first person in. Either require Google to be authoritative, or confirm the email before the account is usable.
 
 ### Tell users what to do instead
 
@@ -110,7 +112,7 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
 end
 ```
 
-A `company.com` user without Workspace sees this message once and signs in with their password. If you want them to use Google afterwards, add a "Connect Google" button on their settings page. They have just signed in with a password, so linking their current Google account there is safe.
+A `company.com` user without Workspace sees this message whenever they try Google, and signs in with their password instead. If you want them to use Google afterwards, add a "Connect Google" button on their settings page. They have just signed in with a password, so linking their current Google account there is safe.
 
 ### Test it
 
@@ -164,6 +166,6 @@ end
 The same question applies to every provider: does it control the mailbox, or did it just check it once?
 
 - **GitHub** and most others check an email once, like Google does for non-Gmail addresses. Store their `uid`, and don't link by email unless you trust that.
-- **Microsoft Entra ID**: the `email` claim is not verified. An admin of *any* tenant can set it to any address. Linking by it was the 2023 "nOAuth" account takeover. Use the `uid`.
+- **Microsoft Entra ID**: the `email` claim is an editable attribute. Before June 2023 it could carry an address from a domain the tenant never verified, and apps that linked by it were open to the "nOAuth" account takeover. Microsoft now strips those addresses from new multi-tenant apps by default, but still [says not to identify users by email](https://learn.microsoft.com/entra/identity-platform/migrate-off-email-claim-authorization). Use the tenant and object IDs (`tid` + `oid`).
 
 That's it! Store the provider's ID, and only trust the email when the provider owns the mailbox.
