@@ -3,6 +3,7 @@ layout: post
 title: "Replacing AppSignal with self-hosted monitoring in Rails"
 author: Yaroslav Shmarov
 tags: ruby-on-rails monitoring solid-errors kamal self-hosting privacy
+modified_date: 2026-12-24
 ---
 
 [EthicsPortal](https://ethicsportal.eu) is whistleblowing software. People use it to report fraud, harassment and corruption at work, so it holds some of the most sensitive data a company has.
@@ -11,12 +12,14 @@ Under the GDPR, every outside service that processes personal data for my custom
 
 AppSignal was on that list. It is a good product from a Dutch company, and I used it for eight months. Today I replaced it with my own code, nearly all of it running on my own server. Two subprocessors are left: one for hosting, one for sending email.
 
+**Updated on 24 December 2026:** I added [Rails Pulse](https://github.com/railspulse/rails_pulse) the day after publishing, so I have request timelines and graphs again (step 6). Solid Errors 0.12 made step 2 shorter.
+
 **In short:**
 
 - Error tracking was the easy part. [Solid Errors](https://github.com/fractaledmind/solid_errors) stores errors in your own database.
 - The hard part is everything that fails outside Rails: the server is down, the database is down, a cron job silently stops.
 - You need at least one check that runs somewhere else.
-- I lost request traces and long history. I can live without them.
+- I lost uptime checks from several regions, and a team that keeps the monitoring running. I can live without them.
 - **For most apps, I would still pay for AppSignal.** More on that [at the end](#should-you-do-this).
 
 ## What AppSignal did, and what does it now
@@ -28,10 +31,10 @@ AppSignal was on that list. It is a good product from a Dutch company, and I use
 | Cron check-ins | A health check that compares each job with its schedule | 3 |
 | Uptime monitoring | A small Cloudflare Worker, every minute | 4 |
 | Server disk, memory, load | A bash script in cron, every 5 minutes | 5 |
-| Slow endpoints | Request logs, summarised with `awk` | 6 |
+| Slow endpoints | Request logs, summarised with `awk`, and Rails Pulse | 6 |
 | JavaScript errors | A small script and a Rails endpoint | 7 |
 | Custom metrics | One log line per event | |
-| Traces of single requests | Nothing. I use rack-mini-profiler in development | |
+| Traces of single requests | Rails Pulse | 6 |
 | Checks from several regions | Nothing | |
 
 ## Give this post to your AI
@@ -53,7 +56,7 @@ https://blog.superails.com/replacing-appsignal-with-self-hosted-rails-monitoring
    until I confirm that each one arrived.
 ```
 
-My production code is longer and tied to my app. The code below is a shorter version. I tested it in a new Rails app, including a fake outage, with Rails 8.1, Ruby 4.0, Postgres, Solid Errors 0.11, GoodJob 4.24, lograge 0.16, Propshaft, import maps and Wrangler 4.70. The server scripts ran on Ubuntu 24.04 with sample logs, and the Worker ran in Wrangler's local mode.
+My production code is longer and tied to my app. The code below is a shorter version. I tested it in a new Rails app, including a fake outage, with Rails 8.1, Ruby 4.0, Postgres, Solid Errors 0.12, Rails Pulse 0.5, GoodJob 4.24, lograge 0.16, Propshaft, import maps and Wrangler 4.70. The server scripts ran on Ubuntu 24.04 with sample logs, and the Worker ran in Wrangler's local mode.
 
 **If your app is different:**
 
@@ -127,13 +130,6 @@ class CreateSolidErrors < ActiveRecord::Migration[8.1]
 end
 ```
 
-`config/application.rb`:
-
-```ruby
-# ErrorStore in config/initializers/solid_errors.rb replaces the gem's own subscriber.
-config.solid_errors.enabled = false
-```
-
 `config/initializers/solid_errors.rb`:
 
 ```ruby
@@ -141,25 +137,13 @@ config.solid_errors.enabled = false
 SolidErrors.username = ENV["SOLIDERRORS_USERNAME"]
 SolidErrors.password = ENV["SOLIDERRORS_PASSWORD"]
 
-class ErrorStore < SolidErrors::Subscriber
-  def report(error, context:, **)
-    error = withhold_message(error) if context[:confidential]
-    super
-  end
+# An error message can quote user data. The place in the code stands in for it.
+SolidErrors.recorded_message = lambda { |error:, context:, **|
+  next error.message unless context[:confidential]
 
-  private
-
-  # The place in the code stands in for the message, so different errors stay apart.
-  def withhold_message(error)
-    backtrace = Array(error.backtrace)
-    location = Rails.backtrace_cleaner.clean(backtrace).first || backtrace.first
-    error.dup.tap do |copy|
-      copy.define_singleton_method(:message) { "Message withheld, raised at #{location}" }
-    end
-  end
-end
-
-Rails.error.subscribe(ErrorStore.new)
+  backtrace = Array(error.backtrace)
+  "Message withheld, raised at #{Rails.backtrace_cleaner.clean(backtrace).first || backtrace.first}"
+}
 
 ActiveSupport::Notifications.subscribe(/\Aerror_(created|reopened)\.solid_errors\z/) do |event|
   error = event.payload[:error]
@@ -189,7 +173,9 @@ With AppSignal, I had excluded all pages used by whistleblowers. That was the sa
 before_action { Rails.error.set_context(confidential: true) }
 ```
 
-Why does `ErrorStore` use the location and not a fixed text like "hidden"? Because of the grouping. With a fixed text, different bugs become one row, and only the first one sends an alert.
+`recorded_message` is new in Solid Errors 0.12. I [added it to the gem](https://github.com/fractaledmind/solid_errors/pull/130), and it replaced a custom subscriber in the first version of this post.
+
+Why does it use the location and not a fixed text like "hidden"? Because of the grouping. With a fixed text, different bugs become one row, and only the first one sends an alert.
 
 ### Delete old errors
 
@@ -627,9 +613,52 @@ ReportsController#index    1204      0    84      310
 DashboardController#show   2310      1    46      120
 ```
 
-There are no graphs, and it does not tell you *why* a page is slow. For that I open the page in development with rack-mini-profiler.
-
 For custom metrics, write one log line per event (`Rails.logger.info("webhook_sent status=200")`) and count the lines with `grep`.
+
+But the logs have no graphs, and they do not tell you *why* a page is slow.
+
+### Rails Pulse: graphs, and why a page is slow
+
+[Rails Pulse](https://github.com/railspulse/rails_pulse) answers that question. It times every request, stores the result in your own database, and has a dashboard. For each request you see the timeline of queries, views and cache calls.
+
+```sh
+bundle add rails_pulse
+bin/rails generate rails_pulse:install
+bin/rails db:migrate
+```
+
+Replace the generated `config/initializers/rails_pulse.rb`:
+
+```ruby
+RailsPulse.configure do |config|
+  config.enabled = !Rails.env.test?
+  config.track_exceptions = false # Solid Errors has them
+  config.capture_actual_sql = false # real SQL contains user data
+  config.ignored_routes = ["/up", "/health", %r{\A/reports/}] # your confidential pages
+end
+```
+
+```ruby
+# config/routes.rb
+mount RailsPulse::Engine, at: "/admin/pulse"
+```
+
+Add its two jobs to the GoodJob schedule from step 3:
+
+```ruby
+rails_pulse_summaries: { cron: "5 * * * *", class: "RailsPulse::SummaryJob" },
+rails_pulse_cleanup: { cron: "15 1 * * *", class: "RailsPulse::CleanupJob" }
+```
+
+What to know:
+
+- **Protect the dashboard.** In production it asks for `RAILS_PULSE_USERNAME` and `RAILS_PULSE_PASSWORD`. You can use your own admin check with `config.authorize`.
+- **Exclude confidential pages.** I record nothing on the pages used by whistleblowers. For those I still have only the logs.
+- **Check what it stores.** It saves the route pattern and SQL without values, but a URL that matches no route is saved as a path. In my app I replace those, and the labels of cache and HTTP calls, which can contain keys and URLs.
+- **Request details are deleted after 30 days.** Daily summaries stay.
+- **It writes a lot of rows.** Version 0.5.0 keeps the timeline of every request, up to a row limit. I run the 0.5.1 prerelease, because my app needs Ransack 6. It has a `store_full_details` setting, so I keep only slow and failed requests and 5% of the rest.
+
+In development, I still use rack-mini-profiler.
 
 ## Step 7. JavaScript errors
 
@@ -893,10 +922,8 @@ The gem touched 33 files. The data processing agreement, the privacy notice and 
 
 ## What I lost
 
-- Traces that show every query in one slow production request.
-- History beyond 30 days.
+- Errors, logs and request details older than 30 days.
 - Uptime checks from several regions.
-- Graphs. I have text in a terminal.
 - A team whose full-time job is to make monitoring work. Now, when my monitoring breaks, I fix it.
 
 ## Should you do this?
