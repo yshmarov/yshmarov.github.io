@@ -287,6 +287,8 @@ It returns the names of failing checks and nothing else. `UptimeWatchJob` comes 
 
 A server cannot tell you that it is down. My check is a Cloudflare Worker with a D1 database. It loads a public page and `/health` every minute, and sends an alert after two failures in a row. It handles no customer data.
 
+This is the small version. In [a separate post](/uptime-monitor-sla-cloudflare-worker) I explain how I use the results to prove an SLA, and compare my monitor with UptimeFlare and Upptime.
+
 Put these three files in `scripts/uptime/`:
 
 `wrangler.jsonc`:
