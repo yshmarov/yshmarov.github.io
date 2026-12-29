@@ -57,7 +57,7 @@ categories: category1 category2  # optional
 - `jekyll-pwa-plugin` - Progressive Web App support
 
 ### Deployment
-GitHub Actions workflow (`.github/workflows/jekyll.yml`) automatically builds and deploys to GitHub Pages on push to `master` branch. Uses Ruby 4.0.9.
+GitHub Actions workflow (`.github/workflows/jekyll.yml`) automatically builds and deploys to GitHub Pages on push to `master` branch. The Ruby version comes from `.ruby-version`.
 
 ### Comments
 Uses Giscus (GitHub Discussions-based) for post comments.

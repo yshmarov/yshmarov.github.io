@@ -4,6 +4,13 @@ on:
   pull_request:
     branches: ["master"]
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
@@ -13,12 +20,13 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0.10"
           bundler-cache: true
       - name: Install libvips
         env:
           DEBIAN_FRONTEND: noninteractive
-        run: sudo apt-get install --fix-missing libvips
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes libvips
       - name: Build
         run: bundle exec jekyll build
         env:
