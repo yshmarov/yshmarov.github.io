@@ -1,10 +1,13 @@
 {
+  "posts/2020-02-29-ror-saas-boilerplate-market-need.png": "d1ce4e8297b4cbf11d63b2114e86800fb0b647ab5d9a1faaa4875091497c8499",
+  "posts/2020-05-11-hosting-paid-videos-on-youtube.png": "65a8ba010c6a09b21ad2dba067e2f27fe72e2ddc21ee55ae2cbcb72ce1182280",
   "posts/2020-06-15-1000-in-aws-credits-for-startups.png": "f7240a40739d7f0a16aaf2aab5b53594097e8ee5c48c274f1a4b633ed12187da",
   "posts/2020-06-29-100-sales-on-udemy.png": "84f588aaaae356dda610481c54a9559877076fa9b04fad2d0b6b2b182e971a24",
   "posts/2020-08-09-rails-activerecord-data-types.png": "0e786be3a00be993f9104533855d6ecd639edb7ef8ada2f70f4a4c85324c53d3",
   "posts/2020-08-16-set-user-status-online.png": "299224a49b34fa3cb853fd4cb547c716ba545171b400af2bcfc7c653d6038614",
   "posts/2020-08-23-ruby-on-rails-sexy-basic-trello-clone.png": "3b56b91c1debc6063690f217f0b09a90851b5acb5ac40c7bd513ab354c611ceb",
   "posts/2020-08-30-3-months-on-skillshare-my-results.png": "a2db74a060a41cdc58656b0767f8b34152b9453b7832f6671d564fe00bcd36b4",
+  "posts/2020-09-07-100-days-on-udemy-my-results.png": "71fd55a30c49543b91dcd01aacc7afa5c90020cea517ee9734ebeeee0d010abe",
   "posts/2020-09-07-install-ruby-on-rails-5-on-ubuntu.png": "713afcaa2b4c3d54aecfd8213211cb3c9c24fab1fe1ba03afcdbf42e0499c710",
   "posts/2020-09-07-install-ruby-on-rails-6-on-ubuntu.png": "057facacd16658b7ba32f9f3d9e719aeee6a35478c2b2526d74865023261553e",
   "posts/2020-09-14-footer-bottom-of-page.png": "90614e24c85e8d1486d6a38182ca9e9ca329dc15a65f4dfcd6697caf73de557c",
@@ -17,6 +20,7 @@
   "posts/2020-10-26-rails-6-install-fontawesome-with-webpacker.png": "33cbbdd737d80d9693e82303ddb6722db15c5feb91498d9ecd124f834966f027",
   "posts/2020-11-02-ruby-on-rails-install-postgresql.png": "faaae7385afda36f55eedbc383d487c4f72f9667639fcdc2737d6e5fa4af4174",
   "posts/2020-11-09-skinny-rails-generators.png": "c177f62932ba6a0ead9177099dbeceef92f46430d6f122108235b77b1e99b7b8",
+  "posts/2020-11-12-launched-my-course-on-gumroad.png": "145bc4614709c37cad7bc1c51a2eeb7676a123423495d92da15f7a33c8ac0f6b",
   "posts/2020-11-16-ruby-on-rails-heroku-load-production-database-in-development.png": "7251e8b5f289878884335ccf3e99d820a64d96704db6b863c8ba9434f2cfb4ae",
   "posts/2020-11-23-action-text-embed-youtube.png": "dd7a9b521bab2bb876a4bb55d21f75f7d1a05e5233c01ea4331b9465a3f4234c",
   "posts/2020-11-30-how-to-code-the-subscription-business-model-saas-service-as-a-service-part-1.png": "1eaf7c77fd53d1a5246d1e537e50b812c623d6ff48b871e52b1820c9abbc06c4",
@@ -339,5 +343,10 @@
   "posts/2026-10-16-rails-world-2026-talks-summarized.png": "50ab65a5a8f749b9a0c973671ac31da2ea88a27d2c0d8ae5af8d4aa444805a00",
   "posts/2026-10-16-rails-world-2026-the-rubygems-compact-index-what-powers-every-bundle-install.png": "a620f516a6c8720b5f4a080090f988d1172e858326489ab035c0e05edb171e57",
   "posts/2026-11-12-self-hosted-inbound-email-rails-postfix-action-mailbox-kamal.png": "b370afe9a8c1bd463195332e5e45f86b1eb9743aded45e441fd1bd1cac03330e",
-  "posts/2026-11-15-whop-oauth.png": "c73f10d31ba22b1bb81d65807781463e7d00f256e76fd00e2bd490008b67ff66"
+  "posts/2026-11-15-whop-oauth.png": "c73f10d31ba22b1bb81d65807781463e7d00f256e76fd00e2bd490008b67ff66",
+  "posts/2026-11-26-voice-intake-rails-pitch-shift-and-why-i-deleted-it.png": "6e6960cc3708b4dc249889316ecd9d693bec7cc63be56ff6e97bd4d6e0fe44d3",
+  "posts/2026-12-12-google-oauth-account-linking.png": "a1ba6729d5df6bd4d2c423e1bbe1534daad0c44661b5b7a5f4a5aa786e5c91d5",
+  "posts/2026-12-17-replacing-appsignal-with-self-hosted-rails-monitoring.png": "3070d26054f800eec3cbf5aee67017d6a981943de230c36b0421129b51137642",
+  "posts/2026-12-24-uptime-monitor-sla-cloudflare-worker.png": "bcf54827485c39f165646624f9b6b69cab099d0b8f44e82a4d3e27cdd273ba1e",
+  "posts/2026-12-27-active-storage-clamav-kamal.png": "d3a8af5d2764b71a7432df73060c7fd8d42f2c0fa1262003cb3d7eb22f21989b"
 }
