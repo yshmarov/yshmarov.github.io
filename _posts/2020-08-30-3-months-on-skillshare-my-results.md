@@ -45,5 +45,3 @@ LESSONS LEARNT =
 => If you are a course creator/educator - sell courses, not minutes watched!
 
 => If you are an entertainer/animator - sell minutes watched!
-
-[This post on IndieHackers](https://www.indiehackers.com/post/3-months-on-skillshare-my-results-973d6e6b6a){:target="blank"}

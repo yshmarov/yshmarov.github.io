@@ -10,7 +10,7 @@ modified_date: 2026-12-24
 
 Under the GDPR, every outside service that processes personal data for my customers is a **subprocessor**. I have to list it, sign an agreement with it, keep checking it, and explain it in every security questionnaire. For a product like this, the shorter the list, the better.
 
-AppSignal was on that list. It is a good product from a Dutch company, and I used it for eight months. Today I replaced it with my own code, nearly all of it running on my own server. Two subprocessors are left: one for hosting, one for sending email.
+AppSignal was on that list. I used it for eight months. Today I replaced it with my own code, nearly all of it running on my own server. Two subprocessors are left: one for hosting, one for sending email.
 
 **Updated on 24 December 2026:** I added [Rails Pulse](https://github.com/railspulse/rails_pulse) the day after publishing, so I have request timelines and graphs again (step 6). Solid Errors 0.12 made step 2 shorter.
 
@@ -19,23 +19,20 @@ AppSignal was on that list. It is a good product from a Dutch company, and I use
 - Error tracking was the easy part. [Solid Errors](https://github.com/fractaledmind/solid_errors) stores errors in your own database.
 - The hard part is everything that fails outside Rails: the server is down, the database is down, a cron job silently stops.
 - You need at least one check that runs somewhere else.
-- I lost uptime checks from several regions, and a team that keeps the monitoring running. I can live without them.
-- **For most apps, I would still pay for AppSignal.** More on that [at the end](#should-you-do-this).
+- I lost uptime checks from several regions. I can live without them.
+- **It makes sense when your data is sensitive.** For an ordinary app, €22 a month costs less than your time. More on that [at the end](#should-you-do-this).
 
 ## What AppSignal did, and what does it now
 
-| AppSignal feature | Replacement | Step |
-|---|---|---|
-| Exceptions | Solid Errors, in my own Postgres | 2 |
-| Alerts | A chat message | 1 |
-| Cron check-ins | A health check that compares each job with its schedule | 3 |
-| Uptime monitoring | A small Cloudflare Worker, every minute | 4 |
-| Server disk, memory, load | A bash script in cron, every 5 minutes | 5 |
-| Slow endpoints | Request logs, summarised with `awk`, and Rails Pulse | 6 |
-| JavaScript errors | A small script and a Rails endpoint | 7 |
-| Custom metrics | One log line per event | |
-| Traces of single requests | Rails Pulse | 6 |
-| Checks from several regions | Nothing | |
+| AppSignal | Now |
+|---|---|
+| Errors, Ruby and JavaScript | Solid Errors |
+| Slow requests | Rails Pulse |
+| Uptime | Cloudflare Worker |
+| Cron check-ins | Health check page |
+| Server health | Bash script in cron |
+| Alerts | Chat message |
+| Checks from several regions | Nothing |
 
 ## Give this post to your AI
 
@@ -926,16 +923,14 @@ The gem touched 33 files. The data processing agreement, the privacy notice and 
 
 - Errors, logs and request details older than 30 days.
 - Uptime checks from several regions.
-- A team whose full-time job is to make monitoring work. Now, when my monitoring breaks, I fix it.
+- Someone else to maintain it. When my monitoring breaks, I fix it.
 
 ## Should you do this?
 
-**Probably not.** AppSignal starts at €22 per month for 250,000 requests (December 2026), with errors, performance, uptime, host metrics and check-ins in one place. My version took several weeks of on-and-off work, and it is worse at most of those things. An AI can copy this post in much less time, but you still own the result. If you count your time, €22 is very cheap.
+**Yes, if your data is sensitive. For an ordinary app, paying is cheaper.** AppSignal starts at €22 per month for 250,000 requests (December 2026). My version took several weeks of on-and-off work. An AI can copy this post in much less time, but you still have to maintain the result.
 
-I was on the free plan, and it locked my account a few times. That was my own doing. The free plan has 30,000 requests a month, and [background jobs count as requests](https://docs.appsignal.com/support/billing/usage.html). My frequent cron jobs used more than half of it, and my own uptime check could have used all of it. For a normal side project, 30,000 is fine.
+I was on the free plan, and it locked my account a few times. The free plan has 30,000 requests a month, and [background jobs count as requests](https://docs.appsignal.com/support/billing/usage.html). My frequent cron jobs used more than half of it, and my own uptime check could have used all of it.
 
 I did it because the calculation is different for a whistleblowing product. One supplier less means one agreement less, one risk less to explain, and one place less where data could end up. That is worth more to my customers than a nice graph.
 
 It was also a fun experiment, and I'm happy I did it. I have more control over my data, I finally record JavaScript errors, and I understand my own server much better than I did before.
-
-I kept my AppSignal account. For my next app with ordinary data, I will probably just install the gem.

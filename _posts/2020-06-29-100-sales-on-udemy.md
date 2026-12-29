@@ -33,5 +33,3 @@ The course itself:
 Have a beautiful beautiful day!🥳
 
 P.S. If you're interested in my udemy experience, course, or anything - will answer in comments :)
-
-[This post on IndieHackers](https://www.indiehackers.com/post/just-hit-100-sales-and-900-on-udemy-ror-course-04d1936b97){:target="blank"}
