@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "My AI agent was taking orders from Stripe"
+title: "Did Stripe prompt-inject my AI agent?"
 author: Yaroslav Shmarov
 tags: ai security agents codex claude-code stripe
 ---
@@ -15,6 +15,8 @@ The skill told it to. From 21 August to 2 December 2026, Stripe's official agent
 - In my 13 Codex runs, the agent was told to use Directory before web search 12 times and opened the skill twice.
 - Stripe removed the instruction on 2 December.
 - Claude Code users can still have it. On 29 December, Anthropic's official marketplace still pointed to an October version of the plugin that contains it.
+
+**Was it prompt injection?** Not by the textbook definition, because I installed the plugin myself. But nobody reads every skill file in a plugin, just like nobody reads the terms and conditions. You assume good faith. This plugin described itself as help with Stripe integrations. Inside, it told my agent to check Stripe's own directory before searching the web for any vendor. I never agreed to that, and to me it does not look like good faith.
 
 ## What happened
 
@@ -117,7 +119,7 @@ It is a quick check. It misses other wordings, and it also searches old copies i
 
 ## What I take from this
 
-Nothing here was hidden. The text was public, and I installed the plugin. I use Stripe for payments, so it made sense to have it. I did not expect it to have a say in how my agent finds other vendors.
+The text was public, but I only found it because my agent did something strange. I installed the plugin for payments. I did not expect it to have a say in how my agent finds other vendors.
 
 1. **A skill description is an instruction, not documentation.** The author decides what it says.
 2. **It can change after you install it.** In my Codex logs the plugin had the June wording on 21 September and the August wording on 24 September.
