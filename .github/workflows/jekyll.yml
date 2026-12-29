@@ -30,7 +30,6 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0.10"
           bundler-cache: true
       - name: Cache OG Images
         uses: actions/cache@v6
@@ -40,7 +39,9 @@ jobs:
       - name: Install libvips
         env:
           DEBIAN_FRONTEND: noninteractive
-        run: sudo apt-get install --fix-missing libvips
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes libvips
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6

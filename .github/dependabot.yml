@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      gems:
+        patterns: ["*"]
+    ignore:
+      # Every version bump regenerates all committed OG images. Upgrade by hand.
+      - dependency-name: jekyll-og-image
+      # 5.x crashes on sites with posts (lavas-project/jekyll-pwa#39).
+      - dependency-name: jekyll-pwa-plugin
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

@@ -10,7 +10,7 @@ group :jekyll_plugins do
   gem 'jekyll-tagging-related_posts'
   gem 'jekyll-target-blank'
   gem 'jekyll-postfiles'
-  gem 'jekyll-og-image'
+  gem 'jekyll-og-image', "~> 3.0.0" # the gem version is part of each image's digest, so any bump regenerates all 350+ committed images
 end
 
 group :test do
