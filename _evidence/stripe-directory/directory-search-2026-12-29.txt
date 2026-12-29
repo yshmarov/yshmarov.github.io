@@ -1,0 +1,361 @@
+2026-12-29T17:37:45Z
+=== CRM
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ CRM Unity LLC                                                                │
+│ We offer Salesforce consulting services, focused primarily on                │
+│ small-to-medium businesses and providing enterprise level quality at a       │
+│ fraction of the cost.                                                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@crmunity                             │
+│                     https://crmunity.com                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ CRMOWN LLC                                                                   │
+│ CRMown is an AI-native business platform that unifies CRM, automation,       │
+│ communication, marketing, analytics, websites, and operational tools into    │
+│ one platform.                                                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@crmown                               │
+│                     https://crmown.com/                                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ CRM-153                                                                      │
+│ CRM, Invoicing, and affiliate platform for small businesses.                 │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@crm153                               │
+│                     https://crm153.com                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ C2C CRM                                                                      │
+│ The real estate CRM for new agents. Leads, commissions, tasks, messaging and │
+│ more.                                                                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@c2ccrm                               │
+│                     https://c2ccrm.com                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Rabble CRM                                                                   │
+│ Web Service Software                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@rabble_crm                           │
+│                     https://rabblecrm.com                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ CRM Stack                                                                    │
+│ Custom CRM Software                                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@crm_stack                            │
+│                     https://usecrmstack.com                                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ The CRM Plus                                                                 │
+│ Real estate client relationship manager.                                     │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@thecrmplus                           │
+│                     https://thecrmplus.com                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Cleave CRM                                                                   │
+│ Cleave CRM is a cloud-based Customer Relationship Management (CRM) platform  │
+│ designed for small and medium-sized businesses. We provide an all-in-one     │
+│ software solution that includes contact management, sales pipeline tracking, │
+│ telephony (VoIP), task management, calendars, proposal… visit URL to learn   │
+│ more                                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@cleavecrm                            │
+│                     https://cleavecrm.com                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ CRM Card Migration Desk                                                      │
+│ AI-assisted software consulting for businesses using HubSpot: sanitized      │
+│ reviews of legacy CRM card definitions, migration plans, and separately      │
+│ scoped implementation of replacement app cards. Fixed-price work is          │
+│ delivered remotely after scope, inputs, and access are confirmed.            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@migrationdesk                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Catale CRM                                                                   │
+│ Catale CRM provides subscription-based roofing CRM software for contractors, │
+│ including customer management, estimating, takeoffs, proposals, projects,    │
+│ and billing tools. Customers are charged at subscription checkout after a    │
+│ 7-day free trial, monthly or annually depending on the … visit URL to learn  │
+│ more                                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@catalecrm                            │
+│                     https://www.catale-crm.com/website                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+10 of 61 total results. Run `stripe directory search CRM --page=2 --limit=10` for the next page of results.
+=== payment processing
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Cardinal Payments                                                            │
+│ consulting services for merchants                                            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@cardinalpayments                     │
+│                     https://www.cardinalpayments.com                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Wishes.inc                                                                   │
+│ We offer gateway services, customer success and support and ongoing account  │
+│ management for our customers that operate online as an e-commerce store or   │
+│ marketplace                                                                  │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@wishesinc                            │
+│                     https://www.wishes.inc                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ SafePay Systems                                                              │
+│ We provide payment operations services for online merchants. We help         │
+│ businesses set up, integrate and maintain their payment processing,          │
+│ including checkout setup, provider onboarding, and ongoing monitoring and    │
+│ support. Merchants pay SafePay a weekly service fee based on their pr… visit │
+│ URL to learn more                                                            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@safepay_systems                      │
+│                     https://safe-pay.tech/                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ MeloPay                                                                      │
+│ MeloDocs is an AI powered automatic document builder in natural language.    │
+│ Simply describe the job in plain English and get a priced, branded document  │
+│ your client can read, sign and pay from one link.                            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@melopay                              │
+│                     https://melopay.ai/                                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Mcash-Sarandi                                                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@sarandicorp                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Payvura                                                                      │
+│ Payment Software                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@payvura                              │
+│                     https://payvura.com                                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Arcana Operations                                                            │
+│ Arcana Operations provides AI consulting, automation development, and        │
+│ e-commerce management services for businesses. Clients are invoiced upon     │
+│ project milestones or on a recurring monthly retainer, with payment          │
+│ collected at the time of invoice.                                            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@arcanaoperations                     │
+│                     https://arcanaoperations.com                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ OmniTender                                                                   │
+│ Hosted subscription software: CodeMonkeys, a browser-based coding agent      │
+│ console. Customers pay a monthly fee for access                              │
+│ and may connect their own AI provider API keys. Sold by OmniTender Systems   │
+│ LLC.                                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@omnitender                           │
+│                     https://omnitender.us                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ iMerchant Solutions                                                          │
+│ Integrated POS, orchestration, CRM and payments                              │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@imerchant                            │
+│                     https://imerchant.io                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Apex Merchant Solution LLC                                                   │
+│ Provider Alerts Service to my clients                                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@apexmerchantsolution                 │
+│                     https://apexmerchantsolution.com/                        │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+10 of 65 total results. Run `stripe directory search 'payment processing' --page=2 --limit=10` for the next page of results.
+=== email api
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Resend                                                                       │
+│ Resend is the email platform for developers.                                 │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@resend                               │
+│                     https://resend.com                                       │
+│                                                                              │
+│ Stripe Apps         Resend                                                   │
+│                     https://stri.pe/sl/OTDjI81V                              │
+│                                                                              │
+│ Provisioning        Provision using                                          │
+│                     `stripe provision resend`                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Dead Simple Email                                                            │
+│ deadsimple.email provides high quality email accounts for agents at a very   │
+│ affordable price point.                                                      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@deadsimple                           │
+│                     https://deadsimple.email                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Penny Post                                                                   │
+│ We offer a transactional email API for software developers. Customers        │
+│ subscribe to monthly plans (with included email volume) or pay metered       │
+│ per-email fees to send their applications' emails, such as password resets,  │
+│ receipts, and notifications, to their own users through our API… visit URL   │
+│ to learn more                                                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@pennypost                            │
+│                     https://pennypost.io                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ SMTP Labs, Inc.                                                              │
+│ Email Testing for Developers.                                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@smtp                                 │
+│                     https://smtp.dev                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Robotomail                                                                   │
+│ Robotomail is a managed email server built for AI agents. One API call       │
+│ creates a real mailbox with full send and receive.                           │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@robotomail                           │
+│                     https://robotomail.com                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Sidebored.io                                                                 │
+│ cloud-based email infrastructure platform that helps businesses send,        │
+│ receive, and manage email reliably at scale through developer-friendly tools │
+│ and APIs.                                                                    │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@sidebored                            │
+│                     https://mailertogo.com                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Loops                                                                        │
+│ Email sending for growing modern software companies                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@loops                                │
+│                     https://loops.so                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ MailFlat                                                                     │
+│ MailFlat is a subscription email service. Customers get permanent,           │
+│ end-to-end encrypted inbox addresses on our domains or on a domain they own, │
+│ plus a developer API and SDKs for automating one-time-password and           │
+│ transactional email workflows. Access is sold as monthly and annual p… visit │
+│ URL to learn more                                                            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@mailflat                             │
+│                     https://mailflat.net                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Lilicorp, Inc.                                                               │
+│ We build software products, developer tools, and online services, including  │
+│ applications that use modern technologies like blockchain.                   │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@lilicorp                             │
+│                     https://postboxapp.cloud                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ AgentMail                                                                    │
+│ API designed to give email inboxes to AI agents. Not AI for your email, but  │
+│ email for your AI.                                                           │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@agentmail                            │
+│                     https://agentmail.to                                     │
+│                                                                              │
+│ Stripe Apps         AgentMail                                                │
+│                     https://stri.pe/sl/xW3ODljz                              │
+│                                                                              │
+│ Provisioning        Provision using                                          │
+│                     `stripe provision agentmail`                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+10 of 24 total results. Run `stripe directory search 'email api' --page=2 --limit=10` for the next page of results.
+=== accounting software
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Symbiotries, Inc.                                                            │
+│ Accruleaf is online accounting software for small businesses, sold as a      │
+│ monthly subscription of $39 per company                                      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@accruleaf                            │
+│                     https://accruleaf.com                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Waypoint by 8 West Ventures, LLC                                             │
+│ Basic subscription accounting software for personal accounting               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@8west_waypoint                       │
+│                     https://waypoint.8westventures.com                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ AccLedger                                                                    │
+│ AccLedger is an accounting app which provides users to record their accounts │
+│ and submit VAT to HMRC.                                                      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@accledger                            │
+│                     https://accledger.com                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ bezucto                                                                      │
+│ SaaS software for freelancers, small companies and accountants in slovakia.  │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@bezucto                              │
+│                     https://bezucto.sk                                       │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Doric Software LLC                                                           │
+│ Monthly subscriptions for Doric, a local-first bookkeeping and accounting    │
+│ software for freelancers and small businesses.                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@doric_software                       │
+│                     https://doricapp.com                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ LedgerWorks Pro Ltd                                                          │
+│ Software for accountants                                                     │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@ledgerworks_pro_ltd                  │
+│                     https://ledgerworkspro.com                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Dallr                                                                        │
+│ Dallr is a cloud-based accounting software that leverages blockchain         │
+│ technology to securely and immutably record financial transactions.          │
+│ Customers are charged during checkout when they subscribe to our service,    │
+│ either monthly or annually.                                                  │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@dallr                                │
+│                     https://dallr.com/                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ QBAI                                                                         │
+│ We help Companies using Quick Books Desktop to view their data, chat with    │
+│ their data, exports, reports and migrations                                  │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@qbai_accounting                      │
+│                     https://qbai.app                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Liqod LLC                                                                    │
+│ AI based Accouting Software for small business.                              │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@liqod                                │
+│                     https://liqod.com                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ MarVal Capital LLC                                                           │
+│ We specialize in developing and providing accounting systems, training and   │
+│ other tools that help businesses track their financial activity and organize │
+│ customer and vendor information in their business.                           │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web                 https://stripe.com/@marval                               │
+│                     https://bookkeeperxl.com                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+10 of 63 total results. Run `stripe directory search 'accounting software' --page=2 --limit=10` for the next page of results.

@@ -1,0 +1,39 @@
+== stripe directory search "EthicsPortal" --format compact
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+No results.
+
+== stripe directory search "whistleblower software" --format compact
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+No results.
+
+== stripe directory search "CRM" --format compact
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+                      Stripe                Machine
+Name      Profile     Apps    Provisioning  Payments  MCP  Link
+Donorbox  @donorbox   —       —             ✅        ✅   —
+Quo       @gowithquo  ✅      ✅            —         —    —
+
+2 of 2 total results.
+
+== stripe directory search "payment processing" --format compact
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+                                             Stripe                Machine
+Name                      Profile            Apps    Provisioning  Payments  MCP  Link
+Simple Easy Transactions  @set_transactions  —       —             ✅        ✅   —
+Shopify                   @shopify           —       ✅            —         —    —
+
+2 of 2 total results.
+
+== stripe directory search "email api" --format compact
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+                       Stripe                Machine
+Name       Profile     Apps    Provisioning  Payments  MCP  Link
+AgentMail  @agentmail  ✅      ✅            —         —    —
+Resend     @resend     ✅      ✅            —         —    —
+
+2 of 2 total results.
+
+== stripe directory search "accounting software" --format compact
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+No results.
+

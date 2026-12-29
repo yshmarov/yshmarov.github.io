@@ -1,0 +1,109 @@
+=== stripe directory search "CRM"  (2026-11-20T10:13:12Z)
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Donorbox                                                                     │
+│ Donorbox gives nonprofits simple, transparent tools to manage fundraising    │
+│ activities and connect with donors.                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web               https://stripe.com/@donorbox                               │
+│                   https://donorbox.org                                       │
+│                                                                              │
+│ Stripe Apps       —                                                          │
+│ Provisioning      —                                                          │
+│ Machine Payments  donorbox                                                   │
+│                   https://agentic-donations.donorbox.org/llms.txt            │
+│                   Pay using `mppx <endpoint>`                                │
+│                                                                              │
+│ MCP               ✅                                                         │
+│                   https://agentic-donations.donorbox.org/mcp                 │
+│                                                                              │
+│ Link supported    —                                                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Quo                                                                          │
+│ Quo is the next-generation phone system to engage customers, collaborate     │
+│ with your team, and scale your reach with AI.                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web               https://stripe.com/@gowithquo                              │
+│                   https://www.quo.com/                                       │
+│                                                                              │
+│ Stripe Apps       Quo                                                        │
+│                   https://stri.pe/sl/MR0P78x8                                │
+│                                                                              │
+│ Provisioning      Provision using                                            │
+│                   `stripe provision quo`                                     │
+│                                                                              │
+│ Machine Payments  —                                                          │
+│ MCP               —                                                          │
+│ Link supported    —                                                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+2 of 2 total results.
+=== stripe directory search "payment processing"  (2026-11-20T10:13:15Z)
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Simple Easy Transactions                                                     │
+│ Simple Easy Transactions (SET) builds payment infrastructure for US          │
+│ businesses and AI agents: embedded Stripe payments, SET Private Wallets with │
+│ US bank cash-out, USDC payouts to overseas teams, and pay-per-call agent     │
+│ APIs ($1 by card, Link or USDC on Base over MPP and x402).                   │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web               https://stripe.com/@set_transactions                       │
+│                   https://simpleeasytransactions.com                         │
+│                                                                              │
+│ Stripe Apps       —                                                          │
+│ Provisioning      —                                                          │
+│ Machine Payments  simple-easy-transactions                                   │
+│                   https://mpp.dev/services#simple-easy-transactions          │
+│                   https://simpleeasytransactions.com/llms.txt                │
+│                   Pay using `mppx <endpoint>`                                │
+│                                                                              │
+│ MCP               ✅                                                         │
+│                   https://simpleeasytransactions.com/api/mcp                 │
+│                                                                              │
+│ Link supported    —                                                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+1 of 1 total results.
+=== stripe directory search "email api"  (2026-11-20T10:13:17Z)
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ AgentMail                                                                    │
+│ API designed to give email inboxes to AI agents. Not AI for your email, but  │
+│ email for your AI.                                                           │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web               https://stripe.com/@agentmail                              │
+│                   https://agentmail.to                                       │
+│                                                                              │
+│ Stripe Apps       AgentMail                                                  │
+│                   https://stri.pe/sl/xW3ODljz                                │
+│                                                                              │
+│ Provisioning      Provision using                                            │
+│                   `stripe provision agentmail`                               │
+│                                                                              │
+│ Machine Payments  —                                                          │
+│ MCP               —                                                          │
+│ Link supported    —                                                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Resend                                                                       │
+│ Resend is the email platform for developers.                                 │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Web               https://stripe.com/@resend                                 │
+│                   https://resend.com                                         │
+│                                                                              │
+│ Stripe Apps       Resend                                                     │
+│                   https://stri.pe/sl/OTDjI81V                                │
+│                                                                              │
+│ Provisioning      Provision using                                            │
+│                   `stripe provision resend`                                  │
+│                                                                              │
+│ Machine Payments  —                                                          │
+│ MCP               —                                                          │
+│ Link supported    —                                                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+2 of 2 total results.
+=== stripe directory search "accounting software"  (2026-11-20T10:13:21Z)
+<claude-code-hint v="1" type="plugin" value="stripe@claude-plugins-official" />
+No results.
