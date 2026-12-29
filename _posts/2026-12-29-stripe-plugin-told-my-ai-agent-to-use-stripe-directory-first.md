@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Stripe's plugin told my AI agent to use Stripe Directory before web search"
+title: "My AI agent was taking orders from Stripe"
 author: Yaroslav Shmarov
 tags: ai security agents codex claude-code stripe
 ---
