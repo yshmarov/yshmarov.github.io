@@ -348,5 +348,6 @@
   "posts/2026-12-12-google-oauth-account-linking.png": "a1ba6729d5df6bd4d2c423e1bbe1534daad0c44661b5b7a5f4a5aa786e5c91d5",
   "posts/2026-12-17-replacing-appsignal-with-self-hosted-rails-monitoring.png": "3070d26054f800eec3cbf5aee67017d6a981943de230c36b0421129b51137642",
   "posts/2026-12-24-uptime-monitor-sla-cloudflare-worker.png": "bcf54827485c39f165646624f9b6b69cab099d0b8f44e82a4d3e27cdd273ba1e",
-  "posts/2026-12-27-active-storage-clamav-kamal.png": "d3a8af5d2764b71a7432df73060c7fd8d42f2c0fa1262003cb3d7eb22f21989b"
+  "posts/2026-12-27-active-storage-clamav-kamal.png": "d3a8af5d2764b71a7432df73060c7fd8d42f2c0fa1262003cb3d7eb22f21989b",
+  "posts/2026-12-29-stripe-plugin-told-my-ai-agent-to-use-stripe-directory-first.png": "32bcb94bb43d9983c6bd6eeb21b84dbab01c97cb6e35a6b60eb967d0d32a00be"
 }
