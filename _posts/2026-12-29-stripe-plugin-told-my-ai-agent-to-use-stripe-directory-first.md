@@ -74,7 +74,7 @@ I ran three different prompts on 13 and 14 November, 13 runs in total. I did not
 | Recommend a service for transactional email | 1 | 0 | 0 |
 | Sign up for EthicsPortal, 14 November | 8 | 8 | 0 |
 
-So 2 times out of 12. When I asked for a CRM, the Stripe skill was the very first thing it opened. Here is [the full list of runs](https://github.com/yshmarov/yshmarov.github.io/blob/master/_evidence/stripe-directory/agent-runs.md).
+So 2 times out of 12. When I asked for a CRM, the Stripe skill was the very first thing it opened. Here is [the full list of runs](/assets/evidence/stripe-directory/agent-runs).
 
 The Stripe command failed both times, so I can't tell you if Directory would have changed the answer. For the CRM, Codex ended up recommending Pipedrive.
 
@@ -93,7 +93,7 @@ I ran a few searches myself. Number of results:
 | email api | 2 | 24 |
 | accounting software | 0 | 63 |
 
-The two CRM results in November were Donorbox and Quo. Here is the full output from [20 November](https://github.com/yshmarov/yshmarov.github.io/blob/master/_evidence/stripe-directory/directory-search-2026-11-20.txt) and [29 December](https://github.com/yshmarov/yshmarov.github.io/blob/master/_evidence/stripe-directory/directory-search-2026-12-29.txt).
+The two CRM results in November were Donorbox and Quo. Here is the full output from [20 November](/assets/evidence/stripe-directory/directory-search-2026-11-20.txt) and [29 December](/assets/evidence/stripe-directory/directory-search-2026-12-29.txt).
 
 According to [Stripe's docs](https://docs.stripe.com/directory), you can get listed by publishing a public Stripe profile.
 
