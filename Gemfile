@@ -1,5 +1,7 @@
 source "https://rubygems.org"
 gem "jekyll", "~> 4.4"
+# The released EventMachine 1.2.7 uses an API removed in Ruby 4.1 (upstream #1032).
+gem "eventmachine", github: "eventmachine/eventmachine", ref: "e4f55083c576148e97c50cfdb6714b32eff224f6"
 gem "minima", git: "https://github.com/jekyll/minima"
 group :jekyll_plugins do
   gem "jekyll-feed"
