@@ -437,6 +437,6 @@ The gem handles all of these. If you write your own version, or your AI does, te
 
 **Probably not, if people only open their own files.** A private photo backup does not need it.
 
-And be honest about what it does. ClamAV finds known malware. It does not find a new virus that nobody has reported yet, and it does not make a file safe. It is one layer. Who may download a file is another one, and I have a gem for that too: [active_storage_authorization](https://github.com/yshmarov/active_storage_authorization).
+And be honest about what it does. ClamAV finds known malware. It does not find a new virus that nobody has reported yet, and it does not make a file safe. It is one layer. Who may download a file is another one, and I have a gem for that too: [active_storage_authorization](/active-storage-authorization).
 
 If something in this recipe does not work in your app, [open an issue](https://github.com/yshmarov/active_storage_clamav/issues).
