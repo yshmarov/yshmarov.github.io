@@ -349,5 +349,7 @@
   "posts/2026-12-17-replacing-appsignal-with-self-hosted-rails-monitoring.png": "3070d26054f800eec3cbf5aee67017d6a981943de230c36b0421129b51137642",
   "posts/2026-12-24-uptime-monitor-sla-cloudflare-worker.png": "bcf54827485c39f165646624f9b6b69cab099d0b8f44e82a4d3e27cdd273ba1e",
   "posts/2026-12-27-active-storage-clamav-kamal.png": "d3a8af5d2764b71a7432df73060c7fd8d42f2c0fa1262003cb3d7eb22f21989b",
-  "posts/2026-12-29-stripe-plugin-told-my-ai-agent-to-use-stripe-directory-first.png": "3049f96a27db68d5011a1b456f53cc5ce59ce6cc8c1b0246f5a39622b38a0b64"
+  "posts/2026-12-29-stripe-plugin-told-my-ai-agent-to-use-stripe-directory-first.png": "3049f96a27db68d5011a1b456f53cc5ce59ce6cc8c1b0246f5a39622b38a0b64",
+  "posts/2026-12-31-active-storage-authorization.png": "dcbbf7d94fcc09f02d573f5a9fe5196a08c5a5f6ccb86656d4074de81015592f",
+  "posts/2026-12-31-active-storage-metadata-stripper.png": "47c92a89ad69b664c6c134df7398f0b65cb5beb46d68ca0e458011d8fc0b8724"
 }
